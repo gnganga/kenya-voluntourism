@@ -1,0 +1,6 @@
+Images in this folder are from Unsplash (https://unsplash.com/license).
+- nairobi.jpg — urban / Nairobi region
+- maasai-mara.jpg — savanna / wildlife
+- lake-naivasha.jpg — freshwater lake / Rift
+- amboseli.jpg — elephants / savanna (Unsplash; evokes Amboseli–Kilimanjaro views)
+- kenya-coast.jpg — Indian Ocean / beach

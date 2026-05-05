@@ -1,0 +1,10 @@
+Brand images in this folder are downloaded from Unsplash (https://unsplash.com/license).
+You may use them for free, including commercially, without permission under the Unsplash License.
+
+Files and source photo IDs (images.unsplash.com):
+- home-hero.jpg — photo-1516026672322-bc52d61a55d5 (East African landscape / savanna)
+- kenya-hub-hero.jpg — photo-1509099836639-18ba1795216d (community / children)
+- donate-hero.jpg — photo-1469571486292-0ba58a3f068b (hands / togetherness)
+- program-card-fallback.jpg — photo-1559027615-cd4628902d4a (volunteering / impact)
+
+Replace with your own photography for production when available.

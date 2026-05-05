@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="8" fill="#f6f3ed"/>
+  <!-- Sun -->
+  <circle cx="23" cy="9" r="4" fill="#e9c46a"/>
+  <!-- Canopy -->
+  <ellipse cx="15" cy="13" rx="10" ry="5" fill="#1b6e52"/>
+  <ellipse cx="15" cy="12" rx="7.5" ry="3.5" fill="#2d8f6f"/>
+  <!-- Trunk -->
+  <rect x="14" y="16" width="2.5" height="10" rx="1" fill="#0f3d2e"/>
+  <!-- Ground hint -->
+  <path fill="#1b6e52" opacity="0.2" d="M4 26c5-2 10-2 15 0 5 2 9 2 13 0v4H4z"/>
+</svg>

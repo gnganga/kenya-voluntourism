@@ -1,0 +1,106 @@
+{
+  "agriculture-food-security-kenya": {
+    "hero": "/images/programs/agriculture-food-security-kenya/hero.jpg",
+    "gallery": [
+      "/images/programs/agriculture-food-security-kenya/gallery-01.jpg",
+      "/images/programs/agriculture-food-security-kenya/gallery-02.jpg"
+    ],
+    "og": "/images/programs/agriculture-food-security-kenya/hero.jpg"
+  },
+  "arts-music-workshops-kenya": {
+    "hero": "/images/programs/arts-music-workshops-kenya/hero.jpg",
+    "gallery": [
+      "/images/programs/arts-music-workshops-kenya/gallery-01.jpg",
+      "/images/programs/arts-music-workshops-kenya/gallery-02.jpg"
+    ],
+    "og": "/images/programs/arts-music-workshops-kenya/hero.jpg"
+  },
+  "childcare-kenya": {
+    "hero": "/images/programs/childcare-kenya/hero.jpg",
+    "gallery": [
+      "/images/programs/childcare-kenya/gallery-01.jpg",
+      "/images/programs/childcare-kenya/gallery-02.jpg"
+    ],
+    "og": "/images/programs/childcare-kenya/hero.jpg"
+  },
+  "community-development-kenya": {
+    "hero": "/images/programs/community-development-kenya/hero.jpg",
+    "gallery": [
+      "/images/programs/community-development-kenya/gallery-01.jpg",
+      "/images/programs/community-development-kenya/gallery-02.jpg"
+    ],
+    "og": "/images/programs/community-development-kenya/hero.jpg"
+  },
+  "construction-community-builds-kenya": {
+    "hero": "/images/programs/construction-community-builds-kenya/hero.jpg",
+    "gallery": [
+      "/images/programs/construction-community-builds-kenya/gallery-01.jpg",
+      "/images/programs/community-development-kenya/gallery-02.jpg"
+    ],
+    "og": "/images/programs/construction-community-builds-kenya/hero.jpg"
+  },
+  "medical-health-outreach-kenya": {
+    "hero": "/images/programs/medical-health-outreach-kenya/hero.jpg",
+    "gallery": [
+      "/images/programs/medical-health-outreach-kenya/gallery-01.jpg",
+      "/images/programs/medical-health-outreach-kenya/gallery-02.jpg"
+    ],
+    "og": "/images/programs/medical-health-outreach-kenya/hero.jpg"
+  },
+  "raptor-conservation-kenya": {
+    "hero": "/images/programs/raptor-conservation-kenya/hero.jpg",
+    "gallery": [
+      "/images/programs/raptor-conservation-kenya/gallery-01.jpg",
+      "/images/programs/raptor-conservation-kenya/gallery-02.jpg"
+    ],
+    "og": "/images/programs/raptor-conservation-kenya/hero.jpg"
+  },
+  "sports-coaching-kenya": {
+    "hero": "/images/programs/sports-coaching-kenya/hero.jpg",
+    "gallery": [
+      "/images/programs/sports-coaching-kenya/gallery-01.jpg",
+      "/images/programs/sports-coaching-kenya/gallery-02.jpg"
+    ],
+    "og": "/images/programs/sports-coaching-kenya/hero.jpg"
+  },
+  "teaching-coastal-mombasa-kenya": {
+    "hero": "/images/programs/teaching-coastal-mombasa-kenya/hero.jpg",
+    "gallery": [
+      "/images/programs/teaching-coastal-mombasa-kenya/gallery-01.jpg",
+      "/images/programs/teaching-coastal-mombasa-kenya/gallery-02.jpg"
+    ],
+    "og": "/images/programs/teaching-coastal-mombasa-kenya/hero.jpg"
+  },
+  "teaching-kenya": {
+    "hero": "/images/programs/construction-community-builds-kenya/hero.jpg",
+    "gallery": [
+      "/images/programs/teaching-kenya/gallery-01.jpg",
+      "/images/programs/teaching-coastal-mombasa-kenya/gallery-01.jpg"
+    ],
+    "og": "/images/programs/construction-community-builds-kenya/hero.jpg"
+  },
+  "urban-community-outreach-kenya": {
+    "hero": "/images/programs/urban-community-outreach-kenya/hero.jpg",
+    "gallery": [
+      "/images/programs/urban-community-outreach-kenya/gallery-01.jpg",
+      "/images/programs/urban-community-outreach-kenya/gallery-02.jpg"
+    ],
+    "og": "/images/programs/urban-community-outreach-kenya/hero.jpg"
+  },
+  "women-empowerment-kenya": {
+    "hero": "/images/programs/women-empowerment-kenya/hero.jpg",
+    "gallery": [
+      "/images/programs/women-empowerment-kenya/gallery-01.jpg",
+      "/images/programs/community-development-kenya/gallery-01.jpg"
+    ],
+    "og": "/images/programs/women-empowerment-kenya/hero.jpg"
+  },
+  "youth-community-care-kenya": {
+    "hero": "/images/programs/youth-community-care-kenya/hero.jpg",
+    "gallery": [
+      "/images/programs/teaching-kenya/gallery-01.jpg",
+      "/images/programs/childcare-kenya/gallery-01.jpg"
+    ],
+    "og": "/images/programs/youth-community-care-kenya/hero.jpg"
+  }
+}

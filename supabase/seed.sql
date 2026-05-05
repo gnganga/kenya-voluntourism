@@ -1,0 +1,2 @@
+-- Optional extra seed rows for local dev.
+-- Default programs, FAQs, blog, and site settings are inserted in migration 002_content_cms.sql.

@@ -1,0 +1,334 @@
+/* Apply flow: registration fee, program choice, Stripe / PayPal */
+
+.apply-flow {
+  max-width: 42rem;
+  margin: 0 auto;
+}
+
+.apply-trust-strip {
+  list-style: none;
+  margin: 0 0 1.25rem;
+  padding: 0.65rem 1rem;
+  font-size: 0.82rem;
+  color: var(--muted);
+  background: color-mix(in srgb, var(--focus) 8%, var(--surface));
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.apply-trust-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.15rem;
+  align-items: center;
+  justify-content: center;
+}
+
+.apply-trust-items li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.apply-trust-items svg {
+  flex-shrink: 0;
+  color: var(--savanna-dark);
+  opacity: 0.92;
+}
+
+.apply-form-panel {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 1.15rem 1.25rem 1.35rem;
+  background: var(--surface);
+  box-shadow: 0 8px 28px color-mix(in srgb, var(--ink) 6%, transparent);
+}
+
+@media (min-width: 640px) {
+  .apply-form-panel {
+    padding: 1.35rem 1.5rem 1.5rem;
+  }
+}
+
+.apply-form-title {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  margin: 0 0 0.35rem;
+}
+
+.apply-form-lead {
+  margin: 0 0 1rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.apply-program-summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.75rem 0.9rem;
+  margin-bottom: 1rem;
+  background: color-mix(in srgb, var(--savanna) 8%, var(--surface));
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.apply-program-summary-main {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  min-width: 0;
+}
+
+.apply-program-summary-icon {
+  flex-shrink: 0;
+  margin-top: 0.05rem;
+  color: var(--savanna-dark);
+}
+
+.apply-fee-badge {
+  font-weight: 700;
+  color: var(--savanna-dark);
+  font-size: 1.05rem;
+}
+
+.apply-field-label {
+  display: block;
+  font-weight: 600;
+  font-size: 0.88rem;
+  margin-bottom: 0.4rem;
+}
+
+.apply-field-label--icon {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.apply-field-label--icon svg {
+  flex-shrink: 0;
+  color: var(--savanna-dark);
+  opacity: 0.88;
+}
+
+.apply-input,
+.apply-form-panel select.apply-input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.55rem 0.65rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  font: inherit;
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.apply-textarea {
+  min-height: 5rem;
+  resize: vertical;
+}
+
+.apply-field {
+  margin-bottom: 1rem;
+}
+
+.apply-field-row {
+  display: grid;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 480px) {
+  .apply-field-row {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.apply-pay-methods {
+  display: grid;
+  gap: 0.65rem;
+  margin: 1.15rem 0 0.75rem;
+}
+
+.apply-pay-gate {
+  margin: 0.35rem 0 0;
+  padding: 0.55rem 0.65rem;
+  font-size: 0.84rem;
+  line-height: 1.4;
+  border-radius: var(--radius);
+  background: color-mix(in srgb, var(--focus) 10%, var(--surface));
+  border: 1px solid var(--line);
+}
+
+@media (min-width: 560px) {
+  .apply-pay-methods {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.apply-pay-card {
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+  padding: 0.85rem 1rem;
+  background: var(--bg);
+}
+
+.apply-pay-card.is-selected {
+  border-color: var(--savanna);
+  background: color-mix(in srgb, var(--savanna) 8%, var(--surface));
+}
+
+.apply-pay-card h3,
+.apply-pay-card-title {
+  margin: 0 0 0.25rem;
+  font-size: 1rem;
+}
+
+.apply-pay-card-title {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.apply-pay-brand-svg {
+  flex-shrink: 0;
+  display: block;
+  height: 1.35rem;
+  width: auto;
+}
+
+.apply-pay-brand-svg--stripe {
+  width: 3.1rem;
+  height: 1.35rem;
+}
+
+.apply-pay-brand-svg--paypal {
+  width: 3.35rem;
+  height: 1.35rem;
+}
+
+.apply-pay-card p {
+  margin: 0 0 0.65rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.apply-paypal-wrap {
+  margin-top: 0.35rem;
+  min-height: 2.75rem;
+}
+
+.apply-footnote {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.45rem;
+  margin: 1rem 0 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.apply-footnote-icon {
+  flex-shrink: 0;
+  margin-top: 0.12rem;
+  color: var(--savanna-dark);
+  opacity: 0.85;
+}
+
+.apply-bottom-nav {
+  margin-top: 1.5rem;
+  text-align: center;
+}
+
+.apply-stay-dates .apply-field-label {
+  margin-bottom: 0.35rem;
+}
+
+.apply-stay-summary {
+  margin: 0 0 1.1rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: color-mix(in srgb, var(--focus) 6%, var(--surface));
+}
+
+.apply-stay-summary-title {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0 0 0.35rem;
+  font-size: 1rem;
+  font-family: var(--font-display);
+}
+
+.apply-stay-summary-title svg {
+  flex-shrink: 0;
+  color: var(--savanna-dark);
+}
+
+.apply-stay-summary-lead {
+  margin: 0 0 0.75rem;
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+
+.apply-stay-meta {
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.apply-pricing-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.86rem;
+}
+
+.apply-pricing-table th,
+.apply-pricing-table td {
+  padding: 0.4rem 0.5rem;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+}
+
+.apply-pricing-table th {
+  font-weight: 600;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.apply-pricing-table tfoot th,
+.apply-pricing-table tfoot td {
+  border-bottom: none;
+  padding-top: 0.55rem;
+  font-size: 0.92rem;
+}
+
+.apply-success-page {
+  max-width: 36rem;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.apply-success-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  margin: 0 auto 0.75rem;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--savanna) 20%, var(--surface));
+  color: var(--savanna-dark);
+}
+
+.apply-success-icon svg {
+  width: 2.1rem;
+  height: 2.1rem;
+}
+
+.apply-success-page h1 {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  margin: 0 0 0.5rem;
+}
